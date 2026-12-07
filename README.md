@@ -1,6 +1,6 @@
 # Frontend experiments
 
-A collection of website redesign concepts, frontend experiments and interface prototypes by Han. Each folder keeps its own files and setup.
+A collection of website redesign concepts, frontend experiments and interface prototypes by Khan. Each folder keeps its own files and setup.
 
 | Concept | Source |
 | --- | --- |
